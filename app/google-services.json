@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "228022104033",
+    "project_id": "loginregister-343b3",
+    "storage_bucket": "loginregister-343b3.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:228022104033:android:68c3ce6b1dfa794b7f2ca0",
+        "android_client_info": {
+          "package_name": "com.example.loginregister"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDYaA4ReCnYryGfe8Slq1l3EL695yqVVpY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
